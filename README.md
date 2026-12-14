@@ -14,7 +14,7 @@
 
 ## 👋 About Me
 
-I'm a B.Tech student at **VIT Vellore** exploring AI and ML. I like building things where **many simple agents produce surprising behaviour**: multi-agent simulations, learning agents, and the experiments and tooling around them. I also build full-stack apps, games, and **deep learning for image restoration**. I'm still firmly in the learning phase and figuring things out as I go.
+I am a B.Tech student at **VIT Vellore** exploring AI and ML. I like building things where **many simple agents produce surprising behaviour**: multi-agent simulations, learning agents, and the experiments and tooling around them. I also build full-stack apps, games, and **deep learning for image restoration**. I'm still firmly in the learning phase and figuring things out as I go.
 
 My process is simple: **read the docs → break things → ask claude → fix them → repeat** until it works.
 
