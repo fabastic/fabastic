@@ -27,4 +27,4 @@
 
 <picture><source media="(max-width: 640px)" srcset="assets/tools-m.svg"><img src="assets/tools.svg" width="100%" alt="Tools: Python, PyTorch, NumPy, TypeScript, React, Three.js, FastAPI, Rust, Godot, Blender, WebGPU, Docker, LaTeX. End of file."></picture>
 
-<a href="https://github.com/fabastic/fabastic/issues/new?title=Message"><picture><source media="(max-width: 640px)" srcset="assets/contact-m.svg"><img src="assets/contact.svg" width="100%" alt="Contact me. Leave a message by opening an issue on GitHub. Messages are public."></picture></a>
+<a href="mailto:malhotravairaj@gmail.com"><picture><source media="(max-width: 640px)" srcset="assets/contact-m.svg"><img src="assets/contact.svg" width="100%" alt="Contact me by email."></picture></a>
