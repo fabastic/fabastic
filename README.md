@@ -1,253 +1,38 @@
-<div align="center">
-<p>
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%2B%20ML-181717?style=for-the-badge" alt="Focus: Full-Stack and ML" />
-  <img src="https://img.shields.io/badge/Status-Always%20Trying-2ea44f?style=for-the-badge" alt="Always trying" />
-</p>
+<picture><source media="(max-width: 640px)" srcset="assets/subject-m.svg"><img src="assets/subject.svg" width="100%" alt="fabastic. Name, face and location redacted. Student, AI and ML. Builds small worlds, fills them with agents, and writes down what they do."></picture>
 
-</div>
+<a href="https://github.com/fabastic/vega-life"><picture><source media="(max-width: 640px)" srcset="assets/file-01-vega-life-m.svg"><img src="assets/file-01-vega-life.svg" width="100%" alt="File 01, the main one: Vega Life. A language model that has to live a human life to learn anything. Born at about 0.5 million parameters; its plan grows it to about 1 billion by age 30. The picture is the recorded cause-and-effect map of one simulated life: 84 years, 22,522 links. Rounds 1 to 8 measured, later rounds built but not yet checked."></picture></a>
 
----
+<a href="https://github.com/fabastic/ElFarolProblem"><picture><source media="(max-width: 640px)" srcset="assets/file-02-elfarol-m.svg"><img src="assets/file-02-elfarol.svg" width="100%" alt="File 02: El Farol, with liars. 100 separate minds, one bar, 60 seats. They can lie to each other; none of them learned to, they learned to babble. PyTorch, with a paper and a live demo."></picture></a>
 
-## 👋 About Me
+<p align="right"><a href="https://el-farol-rho.vercel.app"><b>enter the bar (live demo)</b></a> &nbsp;/&nbsp; <a href="https://github.com/fabastic/ElFarolProblem/tree/main/paper"><b>read the paper</b></a></p>
 
-I am a B.Tech student at **VIT Vellore** exploring AI and ML. I like building things where **many simple agents produce surprising behaviour**: multi-agent simulations, learning agents, and the experiments and tooling around them. I also build full-stack apps, games, and **deep learning for image restoration**. I'm still firmly in the learning phase and figuring things out as I go.
+<a href="https://github.com/fabastic/vega"><picture><source media="(max-width: 640px)" srcset="assets/file-03-vega-m.svg"><img src="assets/file-03-vega.svg" width="100%" alt="File 03: vega. One simulated agent has its senses removed, room by room, until only noise is left, and its internal state is measured. Pre-registered; rounds 1 and 2 are partial runs, round 3 is next. PyTorch."></picture></a>
 
-My process is simple: **read the docs → break things → ask claude → fix them → repeat** until it works.
+<a href="https://github.com/fabastic/procedural-worlds"><picture><source media="(max-width: 640px)" srcset="assets/file-04-worlds-m.svg"><img src="assets/file-04-worlds.svg" width="100%" alt="File 04: Procedural Worlds. Paste a story; Blender draws every place in it from a seed in an ink style and returns a motion comic. Blender 5.2, Python."></picture></a>
 
-Right now I'm focused on:
+<a href="https://github.com/fabastic/vectre"><picture><source media="(max-width: 640px)" srcset="assets/file-05-vectre-m.svg"><img src="assets/file-05-vectre.svg" width="100%" alt="File 05: Vectre. Spectral rendering research: after 5 light bounces the mean colour error is 9.9 for RGB and 1.1 for a 6-component log-space basis. Python, WebGPU."></picture></a>
 
-- 🧠 Running careful, reproducible experiments on learning agents, and writing them up honestly
-- 🧱 Writing cleaner backend logic and wiring it to functional React interfaces
-- 🤝 Building with teams and learning from how others approach problems
+<a href="https://github.com/fabastic/OVERTHRONE"><picture><source media="(max-width: 640px)" srcset="assets/file-06-overthrone-m.svg"><img src="assets/file-06-overthrone.svg" width="100%" alt="File 06: OVERTHRONE. You are the final boss, and the hero sent to kill you learns every move you make. Who the earlier heroes were is redacted. Godot 4 prototype."></picture></a>
 
----
+<a href="https://github.com/fabastic/Semicon-Hackathon-KLA-Solution-2"><picture><source media="(max-width: 640px)" srcset="assets/file-07-kla-m.svg"><img src="assets/file-07-kla.svg" width="100%" alt="File 07: Chip image restoration for the SEMICON India hackathon, KLA track. Noisy input on the left, the team network's output on the right. Team result: SSIM 0.6996, PSNR 25.80 dB. The linked repo is my own separate network."></picture></a>
 
-## ⭐ Featured Projects
+<details>
+<summary><b>files 08 to 15: sealed. open anyway</b></summary>
+<br>
 
-### 🍺 El Farol Bar, with Liars · [ElFarolProblem](https://github.com/Fabastic/ElFarolProblem) · [Live demo](https://el-farol-rho.vercel.app)
+**Mine**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Research](https://img.shields.io/badge/Includes%20a%20paper-7C5CFF?style=flat-square)
+- [friendslop](https://github.com/fabastic/friendslop): Jellybash, a browser party game with wobbly jellybeans. [Play it](https://friendslop-three.vercel.app).
+- [cisviv-renderer](https://github.com/fabastic/cisviv-renderer): a renderer for the CivSys world.
+- [GraviBank-Frontend](https://github.com/fabastic/GraviBank-Frontend) and [GraviComm](https://github.com/fabastic/GraviComm): the reference apps ContextOS was tested on.
 
-> **A hundred separate minds, one bar, sixty seats.** Watch them forecast, broadcast, bluff and learn.
+**With a team**
 
-A reference implementation of W. Brian Arthur's classic **El Farol Bar problem**, extended with **talk**. Every night each patron decides whether to go to the bar, which is fun until it overcrowds. Each patron is an isolated PyTorch brain with two networks: a **speaker** that announces "going" or "staying", and an **actor (DQN)** that decides what to actually do, so a patron can say one thing and do another.
+- [code2create-CivSys](https://github.com/fabastic/code2create-CivSys): a civilisation of simple agents where drought, prices and migration are never scripted. Code2Create 7.0, Team Brogrammers.
+- [ContextOS](https://github.com/fabastic/ContextOS): maps a codebase into behaviours and shows what a change will break. I built the frontend.
+- [Semicon-Hackathon-KLA-Solution](https://github.com/fabastic/Semicon-Hackathon-KLA-Solution): the team network behind the numbers in file 07. Team GitWarriors.
+- [gridtrace](https://github.com/fabastic/gridtrace): replays F1 races with gaps and telemetry.
 
-Every seed runs two towns side by side: a **control** where nobody can hear anybody, and a **broadcast** town with a public feed, where honesty and deception could start to matter.
+</details>
 
-**The finding:** in the accompanying paper, *Cheap Talk at El Farol: Independent Deep Q-Learners Learn to Babble, Not to Deceive*, the learned claims turn out to carry no information.
-
-| What | How |
-|---|---|
-| 📄 **Paper in the repo** | Every number, table and figure is regenerated by scripts, with a macro checker and a LaTeX build |
-| 🔁 **Fully reproducible** | Seeded runs, so reruns reproduce the logged data exactly (72 towns per sweep: 3 population sizes × 12 seeds × 2 conditions) |
-| 📊 **Real statistics** | ε-Nash regret, Gini, deception index, and paired control-versus-broadcast contrasts with bootstrap CIs and permutation tests |
-| 🌐 **Runs in your browser** | A TypeScript port of the PyTorch brains trains in a Web Worker, with stats computed by the real analyzer via Pyodide. No install, no server |
-| ✅ **Validated port** | Checked against PyTorch on 8 seeds × 2 conditions; no metric differed significantly |
-| 🎮 **3D dashboard** | React + React Three Fiber, plus Docker and Vercel deployment, tests, `CITATION.cff` and an MIT license |
-
-### 🧪 vega: A Sensory-Deprivation Experiment on a Simulated Agent · [vega](https://github.com/Fabastic/vega)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![pytest](https://img.shields.io/badge/Tested%20with-pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Pre-registered](https://img.shields.io/badge/Pre--registered-7C5CFF?style=flat-square)
-
-An experiment pipeline that gives one simulated agent a lived history, then studies what its internal state does when outside input is reduced or removed. The agent lives a life in **CivSYS** (my team's civilization simulator, used unmodified as a pinned submodule), is handed off at tick *T* to a separate **"white room"**, and is tested under conditions from a furnished room to full deprivation and pure noise, against an in-civilisation control.
-
-```
-CivSYS life (focal agent) → handoff at tick T → white room (furnished | no exteroception | full deprivation | fade-out | noise-only)
-   + in-civilisation control → capability battery + self-discovery measures on frozen copies → analysis
-```
-
-| What | How |
-|---|---|
-| 🧠 **Two minds** | **v1** rule-based (affect core, scripted reflection, self-model) and **v2** learned (RSSM world model + actor-critic, in PyTorch on CPU) |
-| 🌱 **Bounded growth** | Capacity growth is controlled by the harness; the mind can only *request* more through a typed channel |
-| 📐 **Research discipline** | Pre-registered parameters with a hash change log, and a golden-hash test proving the add-on reproduces unmodified CivSYS exactly when switched off |
-| 🧾 **Honest reporting** | Results, decisions and status are written up per round, including partial runs; the repo states that its "emotions" are functional state variables, not claims of felt experience |
-
-An ongoing project: rounds 1 and 2 are in the repo and round 3 is in preparation.
-
-### 👑 OVERTHRONE: You Are the Hollow King · [OVERTHRONE](https://github.com/Fabastic/OVERTHRONE) · [Site](https://overthrone-bay.vercel.app)
-
-![Godot](https://img.shields.io/badge/Godot%204-478CBF?style=flat-square&logo=godotengine&logoColor=white)
-![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white)
-![Prototype](https://img.shields.io/badge/Prototype-181717?style=flat-square)
-
-A first-person dark-fantasy game prototype with a twist. **By day** you walk the city of Vael, where everyone fears you. **By night** a stranger plays an Inscryption-style board game with you, and each region ends in a "hero" who has come to dethrone you. Fighting one drops you into an arena as the vast final boss, against an **AI hero that learns every skill you throw at him**. Only slowly does the truth surface: every challenger was you.
-
-| What | How |
-|---|---|
-| 🧠 **An enemy that learns** | His mastery of each of your skills climbs exponentially over repeated fights, and he grows stronger every time he dies |
-| ⚔️ **Tick-based combat** | A fixed 0.25 s tick for all fights, with parry, lean and cooldown timing |
-| 🧩 **Deep progression** | 32 skills across 7 classes, a "Throne of Thought" skill tree, relics and prestige |
-| 🎨 **Built entirely in code** | Pixel-art textures, models, UI and every sound effect are generated in script; the only scene file is empty |
-| 🤖 **Autoplay test bot** | A bot plays all seven days and nights end to end, with zero script errors in the last full run |
-
----
-
-## 🏆 Hackathons & Team Projects
-
-### SEMICON India Hackathon 2026: KLA Track
-
-**The challenge:** restore degraded grayscale semiconductor (SEM/TEM) images by removing noise and upscaling 2× in a single pass. I built my own solution and also contributed to our team's (**Team GitWarriors, VIT Vellore**).
-
-#### 🔬 My Solution: NAFNet-Inspired Network · [Semicon-Hackathon-KLA-Solution-2](https://github.com/Fabastic/Semicon-Hackathon-KLA-Solution-2)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NAFNet](https://img.shields.io/badge/NAFNet--inspired-7C5CFF?style=flat-square)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-181717?style=flat-square)
-
-A custom network designed to beat standard U-Net baselines on both structural accuracy and inference speed.
-
-| What | How |
-|---|---|
-| ⚡ **Efficient blocks** | NAFBlocks with a SimpleGate instead of ReLU/GELU, plus Simplified Channel Attention |
-| 🧩 **Clean upscaling** | PixelShuffle instead of interpolation or ConvTranspose, so no checkerboard artifacts |
-| 🎯 **Sharp semiconductor lines** | Composite loss: **L1** (1.0) + **Sobel edge** (0.3) + **FFT** (0.1) |
-| 🛡️ **Robust to unseen noise** | LayerNorm2d and on-the-fly speckle and Gaussian noise augmentation |
-| 📏 **Measured properly** | SSIM and PSNR benchmarking on a validation set |
-
-**What I took from it:** loss design matters as much as architecture. Adding edge and frequency-domain terms is what keeps a restoration model from blurring fine lines.
-
-#### 🤝 Team Solution: Lightweight U-Net · [Semicon-Hackathon-KLA-Solution](https://github.com/Fabastic/Semicon-Hackathon-KLA-Solution)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Team Project](https://img.shields.io/badge/Team%20Project-7C5CFF?style=flat-square)
-
-Our submitted solution: a U-Net that jointly denoises and upscales in one forward pass, handling both **128→256** and **256→512** image pairs, with trained weights and one-command inference.
-
-<div align="center">
-
-| 📈 SSIM | 📡 PSNR | 🧮 Parameters | ⚡ CPU inference | 🕑 Training |
-|:---:|:---:|:---:|:---:|:---:|
-| **0.6996** | **25.80 dB** | **~13.5M** | **~150 ms / image** | **~2 hrs** on a Colab T4 |
-
-</div>
-
-- **Loss:** L1 plus a Sobel edge term (`L = L1 + 0.3·L_edge`)
-- **Upscaling:** PixelShuffle sub-pixel convolution with a global bilinear residual
-- **Honest about limits:** the repo documents its own weaknesses, including 3,200 training samples, no perceptual loss, and limited out-of-distribution testing
-
-### 🌍 Civilization Systems (CivSys) · [code2create-CivSys](https://github.com/Fabastic/code2create-CivSys)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Team Project](https://img.shields.io/badge/Team%20Brogrammers-7C5CFF?style=flat-square)
-
-Built for **Code2Create 7.0** with **Team Brogrammers**. An artificial-civilization and agent-based simulation lab asking one question: **can economic collapse, mass migration or institutional welfare emerge from many simple, bounded-rational agents, without scripting any of it?**
-
-**Why it's different:** many LLM-driven agent sims are slow, costly and impossible to reproduce. CivSys is a **pure-Python deterministic engine** with seeded randomness, so the same seed always gives the same history, and nothing needs a model call per tick.
-
-| What | How |
-|---|---|
-| 🗺️ **Living world** | A 128×128 procedural map with biomes and fertility that agents actually extract from and change |
-| 🧑 **Rich agents** | Needs, personality, emotions, perception, episodic memory, beliefs, skills, inventory, relationships and group membership |
-| 🎲 **Bounded-rational decisions** | Utility scoring plus softmax selection from a seeded RNG (work, eat, migrate, cooperate) |
-| 💰 **Dynamic economy** | Supply and demand markets with EMA pricing, production, and institutional wealth redistribution |
-| 🧪 **Reproducible experiments** | Run Control and Treatment branches from the same seed, then inject an event like a **drought** into one |
-| 🔎 **Causal ledger** | Trace *why* an agent migrated or died through recorded state transitions |
-| 🎮 **2.5D visualization** | React Three Fiber renderer that only draws what the engine decided, kept separate from the simulation |
-
-**The drought demo:** crop output falls, food gets scarce, prices climb, work stops paying off, and agents start migrating. Nobody told them to.
-
-This is the **Review 1** build. The repo documents what works today and a Phase 3 roadmap (larger world, births and aging, deeper culture, full real-time streaming). CivSys is also the foundation of my **vega** experiments above.
-
-### 🧠 ContextOS · [Fabastic/ContextOS](https://github.com/Fabastic/ContextOS)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**A developer tool that statically analyzes a codebase and turns it into a queryable behavioral map**, linking source files, AST symbols, API routes, frontend components and user-facing capabilities. The idea: *deterministic analysis first, AI explanation last.*
-
-**My role:** Frontend & UI contributor. I built the frontend workspace and the reference apps (GraviBank, GraviComm), and worked on the FastAPI environments that feed the analysis engine.
-
-```
-Source code (Python AST + TypeScript AST)
-   → Cross-layer resolution (frontend calls ↔ backend routes)
-   → Behavioral graph (NetworkX)  → PostgreSQL run history
-   → File watcher + changeset diffing
-   → Impact analysis (BFS + risk score)
-   → Scenario tests → Regression evidence → Capability discovery
-```
-
-| Capability | What it does |
-|---|---|
-| 🔍 **Static analysis** | Parses Python (`ast`) and React/TypeScript (`ts-morph`) to extract routes, handlers, components and API calls |
-| 🗺️ **Behavioral graph** | Maps business features like *Withdraw* and *Deposit* to the exact files and functions behind them |
-| 👀 **Live watching** | Re-analyzes on file save and diffs runs using stable content hashes, with no fake node churn |
-| 💥 **Impact analysis** | Breadth-first traversal from changed code to affected behaviors, with a risk score |
-| ✅ **Regression evidence** | Runs scenario tests and links *code change → impact → failing test* in one chain |
-| 🧩 **Capability discovery** | Detects new multi-layer features (a Loan feature across database, route and UI) from structure alone |
-| 🎨 **Interactive visualizer** | React Flow dashboard with behavior path highlighting and source inspection |
-
-Ships with **Banking** and **E-commerce** reference apps, automated test suites, and demo walkthroughs. The Banking graph alone has 76 nodes and 96 edges across 5 behaviors.
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-| | Workflow |
-|---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-181717?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117) ![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0d1117) ![GDScript](https://img.shields.io/badge/GDScript-181717?style=for-the-badge&logo=godotengine&logoColor=white&labelColor=0d1117) ![SQL](https://img.shields.io/badge/SQL-181717?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0d1117) ![HTML5](https://img.shields.io/badge/HTML5-181717?style=for-the-badge&logo=html5&logoColor=white&labelColor=0d1117) ![CSS3](https://img.shields.io/badge/CSS3-181717?style=for-the-badge&logo=css3&logoColor=white&labelColor=0d1117) |
-| **ML / RL / Vision** | ![PyTorch](https://img.shields.io/badge/PyTorch-181717?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=0d1117) • DQN • actor-critic • RSSM world models • U-Net • NAFNet-style blocks • Sobel & FFT losses • SSIM / PSNR • |
-| **Simulation & Research** | • Agent-based modelling • NumPy / SciPy • NetworkX • seeded, reproducible experiments • pre-registration • statistical testing (bootstrap, permutation) • LaTeX • |
-| **Game Dev** | ![Godot](https://img.shields.io/badge/Godot%204-181717?style=for-the-badge&logo=godotengine&logoColor=white&labelColor=0d1117) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-181717?style=for-the-badge&logo=react&logoColor=white&labelColor=0d1117) ![Vite](https://img.shields.io/badge/Vite-181717?style=for-the-badge&logo=vite&logoColor=white&labelColor=0d1117) ![Tailwind](https://img.shields.io/badge/Tailwind-181717?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=0d1117) ![Three.js](https://img.shields.io/badge/Three.js-181717?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=0d1117) |
-| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-181717?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0d1117) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181717?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0d1117) ![SQLite](https://img.shields.io/badge/SQLite-181717?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=0d1117) |
-| **Tools & Deploy** | ![Git](https://img.shields.io/badge/Git-181717?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117) ![Docker](https://img.shields.io/badge/Docker-181717?style=for-the-badge&logo=docker&logoColor=white&labelColor=0d1117) ![Vercel](https://img.shields.io/badge/Vercel-181717?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117) ![pytest](https://img.shields.io/badge/pytest-181717?style=for-the-badge&logo=pytest&logoColor=white&labelColor=0d1117) |
-
-</div>
-
----
-
-## 📊 Snapshot
-
-<div align="center">
-
-[![Followers](https://img.shields.io/github/followers/Fabastic?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=7C5CFF)](https://github.com/Fabastic?tab=followers)
-![Hackathons](https://img.shields.io/badge/Hackathons-2-7C5CFF?style=for-the-badge&labelColor=0d1117)
-![Featured Projects](https://img.shields.io/badge/Featured%20Projects-7-7C5CFF?style=for-the-badge&labelColor=0d1117)
-![Pull Shark](https://img.shields.io/badge/Achievement-Pull%20Shark%20🦈-7C5CFF?style=for-the-badge&labelColor=0d1117)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-Full--Stack%20%2B%20ML-181717?style=flat-square)
-
-</div>
-
----
-
-## 🌱 Currently
-
-- 🔭 Running pre-registered experiments on simulated agents in **vega** (round 3 in preparation)
-- 🎮 Building **OVERTHRONE**, a game where the final boss is you
-- 🧪 Improving image-restoration models: better losses, more data, proper out-of-distribution testing
-- 🏆 Collecting achievements, starting with **Pull Shark** 🦈
-
----
-
-## 🤝 Let's Connect
-
-I'm always happy to talk code, swap project ideas, or collaborate on something new.
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Fabastic-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fabastic)
-
-*"Read the docs, make plenty of mistakes, keep iterating."* ✨
-
-</div>
+<picture><source media="(max-width: 640px)" srcset="assets/tools-m.svg"><img src="assets/tools.svg" width="100%" alt="Tools: Python, PyTorch, NumPy, TypeScript, React, Three.js, FastAPI, Rust, Godot, Blender, WebGPU, Docker, LaTeX. End of file."></picture>
