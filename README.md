@@ -12,22 +12,18 @@
 
 <a href="https://github.com/fabastic/vectre"><picture><source media="(max-width: 640px)" srcset="assets/file-05-vectre-m.svg"><img src="assets/file-05-vectre.svg" width="100%" alt="File 05: Vectre. Spectral rendering research: after 5 light bounces the mean colour error is 9.9 for RGB and 1.1 for a 6-component log-space basis. Python, WebGPU."></picture></a>
 
-<a href="https://github.com/fabastic/OVERTHRONE"><picture><source media="(max-width: 640px)" srcset="assets/file-06-overthrone-m.svg"><img src="assets/file-06-overthrone.svg" width="100%" alt="File 06: OVERTHRONE. You are the final boss, and the hero sent to kill you learns every move you make. Who the earlier heroes were is redacted. Godot 4 prototype."></picture></a>
-
-<a href="https://github.com/fabastic/Semicon-Hackathon-KLA-Solution-2"><picture><source media="(max-width: 640px)" srcset="assets/file-07-kla-m.svg"><img src="assets/file-07-kla.svg" width="100%" alt="File 07: Chip image restoration for the SEMICON India hackathon, KLA track. Noisy input on the left, the team network's output on the right. Team result: SSIM 0.6996, PSNR 25.80 dB. The linked repo is my own separate network."></picture></a>
-
 <details>
-<summary><picture><source media="(max-width: 640px)" srcset="assets/sealed-m.svg"><img src="assets/sealed.svg" width="96%" alt="Files 08 to 15: sealed. Open anyway."></picture></summary>
+<summary><picture><source media="(max-width: 640px)" srcset="assets/sealed-m.svg"><img src="assets/sealed.svg" width="96%" alt="Files 06 to 13: sealed. Open anyway."></picture></summary>
 <br>
 
-<a href="https://friendslop-three.vercel.app"><picture><source media="(max-width: 640px)" srcset="assets/file-08-jellybash-m.svg"><img src="assets/file-08-jellybash.svg" width="100%" alt="File 08: Jellybash (solo). Browser party game with wobbly jellybeans. Click to play."></picture></a>
-<a href="https://github.com/fabastic/cisviv-renderer"><picture><source media="(max-width: 640px)" srcset="assets/file-09-civ-renderer-m.svg"><img src="assets/file-09-civ-renderer.svg" width="100%" alt="File 09: CivSys renderer (solo). Draws the CivSys world in the browser."></picture></a>
-<a href="https://github.com/fabastic/GraviBank-Frontend"><picture><source media="(max-width: 640px)" srcset="assets/file-10-gravibank-m.svg"><img src="assets/file-10-gravibank.svg" width="100%" alt="File 10: GraviBank (solo). A test bank. ContextOS was pointed at it."></picture></a>
-<a href="https://github.com/fabastic/GraviComm"><picture><source media="(max-width: 640px)" srcset="assets/file-11-gravicomm-m.svg"><img src="assets/file-11-gravicomm.svg" width="100%" alt="File 11: GraviComm (solo). A test shop. ContextOS was pointed at it."></picture></a>
-<a href="https://github.com/fabastic/code2create-CivSys"><picture><source media="(max-width: 640px)" srcset="assets/file-12-civsys-m.svg"><img src="assets/file-12-civsys.svg" width="100%" alt="File 12: CivSys (team). Drought, prices, migration. None of it scripted. Code2Create 7.0."></picture></a>
-<a href="https://github.com/fabastic/ContextOS"><picture><source media="(max-width: 640px)" srcset="assets/file-13-contextos-m.svg"><img src="assets/file-13-contextos.svg" width="100%" alt="File 13: ContextOS (team). Shows what a code change will break. I built the frontend."></picture></a>
-<a href="https://github.com/fabastic/Semicon-Hackathon-KLA-Solution"><picture><source media="(max-width: 640px)" srcset="assets/file-14-kla-team-m.svg"><img src="assets/file-14-kla-team.svg" width="100%" alt="File 14: KLA team network (team). The network behind the numbers in file 07. Team GitWarriors."></picture></a>
-<a href="https://github.com/fabastic/gridtrace"><picture><source media="(max-width: 640px)" srcset="assets/file-15-gridtrace-m.svg"><img src="assets/file-15-gridtrace.svg" width="100%" alt="File 15: GridTrace (team). Replays F1 races with gaps and telemetry."></picture></a>
+<a href="https://friendslop-three.vercel.app"><picture><source media="(max-width: 640px)" srcset="assets/file-06-jellybash-m.svg"><img src="assets/file-06-jellybash.svg" width="100%" alt="File 06: Jellybash (solo). Browser party game with wobbly jellybeans. Click to play."></picture></a>
+<a href="https://github.com/fabastic/cisviv-renderer"><picture><source media="(max-width: 640px)" srcset="assets/file-07-civ-renderer-m.svg"><img src="assets/file-07-civ-renderer.svg" width="100%" alt="File 07: CivSys renderer (solo). Draws the CivSys world in the browser."></picture></a>
+<a href="https://github.com/fabastic/GraviBank-Frontend"><picture><source media="(max-width: 640px)" srcset="assets/file-08-gravibank-m.svg"><img src="assets/file-08-gravibank.svg" width="100%" alt="File 08: GraviBank (solo). A test bank. ContextOS was pointed at it."></picture></a>
+<a href="https://github.com/fabastic/GraviComm"><picture><source media="(max-width: 640px)" srcset="assets/file-09-gravicomm-m.svg"><img src="assets/file-09-gravicomm.svg" width="100%" alt="File 09: GraviComm (solo). A test shop. ContextOS was pointed at it."></picture></a>
+<a href="https://github.com/fabastic/code2create-CivSys"><picture><source media="(max-width: 640px)" srcset="assets/file-10-civsys-m.svg"><img src="assets/file-10-civsys.svg" width="100%" alt="File 10: CivSys (team). Drought, prices, migration. None of it scripted. Code2Create 7.0."></picture></a>
+<a href="https://github.com/fabastic/ContextOS"><picture><source media="(max-width: 640px)" srcset="assets/file-11-contextos-m.svg"><img src="assets/file-11-contextos.svg" width="100%" alt="File 11: ContextOS (team). Shows what a code change will break. I built the frontend."></picture></a>
+<a href="https://github.com/fabastic/Semicon-Hackathon-KLA-Solution"><picture><source media="(max-width: 640px)" srcset="assets/file-12-kla-team-m.svg"><img src="assets/file-12-kla-team.svg" width="100%" alt="File 12: KLA team network (team). Cleans and doubles chip images. SSIM 0.6996, PSNR 25.80 dB."></picture></a>
+<a href="https://github.com/fabastic/gridtrace"><picture><source media="(max-width: 640px)" srcset="assets/file-13-gridtrace-m.svg"><img src="assets/file-13-gridtrace.svg" width="100%" alt="File 13: GridTrace (team). Replays F1 races with gaps and telemetry."></picture></a>
 
 </details>
 
